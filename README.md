@@ -1,4 +1,12 @@
-# FireVoice 1.1
+# FireVoice API
+
+The engine and local API behind **[FireVoice](https://firevoice.fabwaseem.com)**: expressive text-to-speech, voice cloning and speech-to-text that run on your own GPU.
+
+- Desktop app and downloads: [fabwaseem/firevoice](https://github.com/fabwaseem/firevoice)
+- Website: [firevoice.fabwaseem.com](https://firevoice.fabwaseem.com) ([source](https://github.com/fabwaseem/firevoice-landing))
+- This repo: the Python backend, CLI and HTTP API (`firevoice` package, version 1.4.0)
+
+Built by [Waseem Anjum](https://fabwaseem.com). Need to post the results? [Reelspan](https://reelspan.com) schedules video and audio posts across social networks.
 
 Local, expressive text-to-speech and speech-to-text engine for one GPU, and the backend of the FireVoice desktop app.
 Many open models behind one service, one CLI and one HTTP API. No per-character fees, no rate limits, every take validated.
@@ -147,7 +155,7 @@ Manage everything else the same way:
 firevoice engines                     # capabilities, licence, install status, speed
 firevoice engines info voxcpm2        # every --param with type, default and range
 firevoice voices list --language ur --gender female        # filters: --language --gender --kind --tag -q
-firevoice voices add --name me --ref clip.wav --consent --language en --accent "Lahore"
+firevoice voices add --name me --ref clip.wav --consent --language en --accent "Punjabi"
 firevoice voices add --name narrator --description "a warm, deep documentary narrator"   # designed + locked
 firevoice voices update --name me --description "my studio voice" --tags mine,studio
 firevoice voices default --name me
@@ -422,4 +430,4 @@ Develop: `pytest` (CPU only, null engine, about 2 minutes; covers the service, e
 
 ## License
 
-MIT for this code. Model weights carry their own licences (table above); non-commercial engines are for personal use.
+MIT for this code (see [LICENSE](LICENSE)). Model weights carry their own licences (table above); non-commercial engines are for personal use.
